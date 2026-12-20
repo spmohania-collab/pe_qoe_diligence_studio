@@ -12,3 +12,8 @@ logs/
 Thumbs.db
 .venv/
 venv/
+
+# Local databases / generated caches (never commit)
+*.db
+*.sqlite
+*.sqlite3
